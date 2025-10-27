@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stránka sa nenašla – Stefan</title>
+  <meta name="description" content="Ospravedlňujeme sa, stránka neexistuje. Vráťte sa na domovskú stránku." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Preskočiť na obsah</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-wrap">
+      <a class="logo" href="index.html">Stefan</a>
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+        <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" role="navigation" aria-label="Hlavná navigácia">
+        <ul>
+          <li><a href="index.html">Domov</a></li>
+          <li><a href="o-mne.html">O mne</a></li>
+          <li><a href="projekty.html">Projekty</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav aria-label="Drobečková navigácia" class="breadcrumb">
+    <ol class="container">
+      <li><a href="index.html">Domov</a></li>
+      <li aria-current="page">404</li>
+    </ol>
+  </nav>
+
+  <main id="main" class="container section center">
+    <h1>404 – Ups, stránka sa nenašla</h1>
+    <p>Možno bol odkaz zastaraný alebo preklep v URL.</p>
+    <p><a class="btn" href="index.html">Späť na domov</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="copy">© <span id="year"></span> Stefan.</div>
+    </div>
+    <button id="toTop" class="to-top" aria-label="Späť hore">↑</button>
+  </footer>
+</body>
+</html>

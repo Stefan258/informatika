@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stefan – osobná stránka | Profil, projekty, kontakt</title>
+  <meta name="description" content="Oficiálna osobná stránka Stefan. Profil, zručnosti, vybrané projekty a kontakt." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preload" href="assets/img/hero.jpg" as="image" imagesrcset="./assets/img/hero.jpg 1200w, ./assets/img/hero-800.jpg 800w, ./assets/img/hero-480.jpg 480w" imagesizes="100vw" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Preskočiť na obsah</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-wrap">
+      <a class="logo" href="index.html" aria-label="Domov – Stefan">Osobná stránka</a>
+
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" role="navigation" aria-label="Hlavná navigácia">
+        <ul>
+          <li><a href="index.html" aria-current="page">Domov</a></li>
+          <li><a href="o-mne.html">O mne</a></li>
+          <li><a href="projekty.html">Projekty</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container grid-2">
+        <div class="hero__text">
+          <h1>Štefan Tkačik</h1>
+          <p class="lead">„Učiť sa, tvoriť, zdieľať.“</p>
+          <div class="btn-row">
+            <a class="btn" href="#o-mne">Zisti viac</a>
+            <a class="btn btn--secondary" href="kontakt.html">Kontaktuj ma</a>
+          </div>
+        </div>
+        <figure class="hero__media">
+          <img
+            src="assets/img/hero-800.jpg"
+            srcset="./assets/img/hero-480.jpg 480w, ./assets/img/hero-800.jpg 800w, ./assets/img/hero.jpg 1200w"
+            sizes="(max-width: 48rem) 100vw, 50vw"
+            alt="Ilustračný hero obrázok"
+            loading="eager" width="1200" height="900" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- O mne (stručný úvod) -->
+    <section id="o-mne" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>O mne</h2>
+          <p>Som študent/pedagóg so záujmom o technológie, vzdelávanie a data‑driven projekty. Zameriavam sa na zrozumiteľné materiály a použiteľné riešenia.</p>
+          <p><a class="link" href="o-mne.html">Prečítať viac</a></p>
+        </div>
+        <figure class="profile">
+          <img src="assets/img/profile.jpg" alt="Profilová fotografia Stefan" loading="lazy" width="200" height="200" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Projekty (výber) -->
+    <section class="section">
+      <div class="container">
+        <h2>Vybrané projekty</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="assets/img/project1.jpg" alt="Náhľad projektu 1" loading="lazy" width="800" height="600" />
+            <div class="card__body">
+              <h3>Analýza dotazníkov</h3>
+              <p>Skript a dashboard pre analýzu odpovedí (R/Python).</p>
+              <div class="tags"><span>R</span><span>Python</span><span>DataViz</span></div>
+              <a class="btn btn--sm" href="#" aria-label="Zobraziť demo projektu Analýza dotazníkov">Demo</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/img/project2.jpg" alt="Náhľad projektu 2" loading="lazy" width="800" height="600" />
+            <div class="card__body">
+              <h3>E‑learning moduly</h3>
+              <p>Interaktívne materiály pre predmet Informatika.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <a class="btn btn--sm" href="#">GitHub</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/img/project3.jpg" alt="Náhľad projektu 3" loading="lazy" width="800" height="600" />
+            <div class="card__body">
+              <h3>Správa obsahu</h3>
+              <p>Jednoduchý statický web so zameraním na rýchlosť a SEO.</p>
+              <div class="tags"><span>SEO</span><span>Static</span></div>
+              <a class="btn btn--sm" href="projekty.html">Viac projektov</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zručnosti -->
+    <section class="section section--alt">
+      <div class="container">
+        <h2>Zručnosti</h2>
+        <ul class="skills">
+          <li>Výučba & metodika</li>
+          <li>Analýza dát (R/Python)</li>
+          <li>Web (HTML, CSS, JS)</li>
+          <li>Git & dokumentácia</li>
+          <li>Prezentácie & komunikácia</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="sr-only">Kontakt</h2>
+        <p><strong>E‑mail:</strong> <a href="mailto:stefan@example.com">stefan@example.com</a></p>
+        <p class="socials">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="X/Twitter">X</a>
+        </p>
+      </div>
+      <div class="copy">© <span id="year"></span> Stefan. Všetky práva vyhradené.</div>
+    </div>
+    <button id="toTop" class="to-top" aria-label="Späť hore">↑</button>
+  </footer>
+</body>
+</html>

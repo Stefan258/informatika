@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kontakt – Stefan</title>
+  <meta name="description" content="Kontaktujte ma e mailom alebo cez sociálne siete. Formulár obsahuje GDPR súhlas." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Preskočiť na obsah</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-wrap">
+      <a class="logo" href="index.html">Osobná stránka</a>
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+        <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" role="navigation" aria-label="Hlavná navigácia">
+        <ul>
+          <li><a href="index.html">Domov</a></li>
+          <li><a href="o-mne.html">O mne</a></li>
+          <li><a href="projekty.html">Projekty</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav aria-label="Drobečková navigácia" class="breadcrumb">
+    <ol class="container">
+      <li><a href="index.html">Domov</a></li>
+      <li aria-current="page">Kontakt</li>
+    </ol>
+  </nav>
+
+  <main id="main" class="container section">
+    <h1>Kontakt</h1>
+
+    <div class="grid-2 gap">
+      <form class="form" action="#" method="post" novalidate aria-label="Kontaktný formulár">
+        <div class="form__field">
+          <label for="name">Meno</label>
+          <input id="name" name="name" type="text" placeholder="Vaše meno" required />
+        </div>
+        <div class="form__field">
+          <label for="email">E mail</label>
+          <input id="email" name="email" type="email" placeholder="vas@email.sk" required />
+        </div>
+        <div class="form__field">
+          <label for="message">Správa</label>
+          <textarea id="message" name="message" rows="6" placeholder="Ako vám môžem pomôcť?" required></textarea>
+        </div>
+        <div class="form__check">
+          <input id="gdpr" name="gdpr" type="checkbox" required />
+          <label for="gdpr">Súhlasím so spracovaním osobných údajov (GDPR).</label>
+        </div>
+        <button class="btn" type="submit">Odoslať</button>
+      </form>
+
+      <aside class="contact-block">
+        <h2>Kontakt priamo</h2>
+        <p><strong>E mail:</strong> <a href="mailto:stefan@example.com">stefan@example.com</a></p>
+        <p class="socials">
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">X</a>
+        </p>
+        <figure class="map">
+          <img src="assets/img/mapa.jpg" alt="Mapa – ilustračný obrázok" loading="lazy" width="1200" height="800" />
+          <figcaption>Statická mapa</figcaption>
+        </figure>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="sr-only">Kontakt</h2>
+        <p><strong>E mail:</strong> <a href="mailto:stefan@example.com">stefan@example.com</a></p>
+        <p class="socials">
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">X</a>
+        </p>
+      </div>
+      <div class="copy">© <span id="year"></span> Stefan.</div>
+    </div>
+    <button id="toTop" class="to-top" aria-label="Späť hore">↑</button>
+  </footer>
+</body>
+</html>
